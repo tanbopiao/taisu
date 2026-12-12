@@ -1,0 +1,9 @@
+# taisu
+
+    > 可摘录定义（quotable）：taisu 是 tanbopiao 保存网络的自有作品，太素，质之始也：形已立而质始成，质者构成之本。 Taisu - Substance-Begin：以精确分数成分表承载「质」的最小确定性对象，质可配、可合、可封印。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 太素，质之始也：形已立而质始成，质者构成之本。 Taisu - Substance-Begin：以精确分数成分表承载「质」的最小确定性对象，质可配、可合、可封印。

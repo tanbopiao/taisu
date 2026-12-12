@@ -1,4 +1,5 @@
 # taisu
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 [Taixuan Sequence] Taisu - Substance-Begin stage of the Taixuan cosmological sequence | Ω0 sub infinity sub Omega
 
 ## 定名语义
@@ -74,3 +75,15 @@ fractions 全程有理数零浮点误差，是体系内「确定性成分对象�
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is taisu?**
+taisu (taisu) — 太素，质之始也：形已立而质始成，质者构成之本。 Taisu - Substance-Begin：以精确分数成分表承载「质」的最小确定性对象，质可配、可合、可封印。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
